@@ -1,5 +1,7 @@
 https://geekworm.com/blogs/news/how-to-mount-usb-storage-on-raspberry-pi
 
+https://www.raspberrypi-spy.co.uk/2014/05/how-to-mount-a-usb-flash-disk-on-the-raspberry-pi/
+
 Prepare the Mount Point
 First make a directory in which to mount the USB drive
 
