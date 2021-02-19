@@ -23,3 +23,8 @@ Steps:
 11. passwd to change password
 12. Update: sudo apt-get update ; sudo apt-get upgrade
 DONE!
+connect fan:
+https://www.youtube.com/watch?v=jfzOjDSyjuo
+
+pin ground and v5 (#4 and #6)
+
