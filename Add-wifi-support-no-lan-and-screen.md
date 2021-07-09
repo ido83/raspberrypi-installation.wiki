@@ -4,22 +4,22 @@
 
 ## Raspbian Buster:
 
-`country=US # Your 2-digit country code 
-ctrl_interface=DIR=/var/run/wpa_supplicant 
-GROUP=netdev 
-network={ 
-    ssid="YOUR_NETWORK_NAME" 
-    psk="YOUR_PASSWORD" 
-    key_mgmt=WPA-PSK 
-}` 
+`country=US # Your 2-digit country code  
+ctrl_interface=DIR=/var/run/wpa_supplicant   
+GROUP=netdev   
+network={   
+    ssid="YOUR_NETWORK_NAME"  
+    psk="YOUR_PASSWORD"   
+    key_mgmt=WPA-PSK  
+}`  
 
 ## If you're using Raspbian Jessie or older, use this instead:
 
-`network={ 
-    ssid="YOUR_NETWORK_NAME" 
-    psk="YOUR_PASSWORD" 
-    key_mgmt=WPA-PSK 
-}` 
+`network={  
+    ssid="YOUR_NETWORK_NAME"  
+    psk="YOUR_PASSWORD"  
+    key_mgmt=WPA-PSK  
+}`  
 
 
 - add empty "ssh" file
