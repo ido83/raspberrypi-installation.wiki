@@ -4,7 +4,7 @@
 
 ## Raspbian Buster:
 
-`country=US # Your 2-digit country code  \
+`country=US # Your 2-digit country code  </br>
 ctrl_interface=DIR=/var/run/wpa_supplicant \   
 GROUP=netdev   \
 network={   \
