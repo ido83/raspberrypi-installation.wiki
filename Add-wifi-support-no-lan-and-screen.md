@@ -15,11 +15,11 @@ network={
 
 ## If you're using Raspbian Jessie or older, use this instead:
 
-`network={  
+```network={  
     ssid="YOUR_NETWORK_NAME"  
     psk="YOUR_PASSWORD"  
     key_mgmt=WPA-PSK  
-}`  
+}``` 
 
 
 - add empty "ssh" file
